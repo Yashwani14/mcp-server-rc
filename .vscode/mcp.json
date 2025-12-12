@@ -1,0 +1,16 @@
+{
+  "inputs": [],
+  "servers": {
+    "McpAddServer": {
+      "type": "stdio",
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "mcp-add-server:latest"
+      ],
+      "env": {}
+    }
+  }
+}

@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  mcp-add-server:
+    image: mcp-add-server:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: mcp-add-server
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    environment:
+      - DOTNET_ENVIRONMENT=Production
+      - ASPNETCORE_URLS=http://+:5000
+    stdin_open: true
+    tty: true
